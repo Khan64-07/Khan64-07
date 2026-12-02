@@ -47,7 +47,9 @@ I started for curiosity: account set up, first lines of Python written, and alre
 happily losing hours in the terminal. There are no shortcuts—I’m grasping
 each concept from the ground up before moving on to the next. This README is,
 literally, my programmer `git log`: it evolves whenever I have something new to share.
-
+<br><br>
+While learning leanguages like Python, I really got intereseted in the field of AI and algorithms,
+so I took advantage of my programming knowledge and math interest to start learning about it.
 <!-- ✏️ EDITAR: cuando tengas más claro tu enfoque (web, datos, backend, juegos...) cuéntalo aquí -->
 
 </td>
