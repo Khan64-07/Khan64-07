@@ -50,6 +50,7 @@ literally, my programmer `git log`: it evolves whenever I have something new to 
 <br><br>
 While learning leanguages like Python, I really got intereseted in the field of AI and algorithms,
 so I took advantage of my programming knowledge and math interest to start learning about it.
+I like building and making cool stuff with what I learn, someday I will make something with AI too ;)
 <!-- ✏️ EDITAR: cuando tengas más claro tu enfoque (web, datos, backend, juegos...) cuéntalo aquí -->
 
 </td>
