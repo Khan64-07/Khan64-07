@@ -19,8 +19,8 @@
 
 ```text
 [ ok ] loading profile: khan64-07
-[ ok ] status: building fundamentals
-[....] next boot → sql · javascript · typescript
+[ ok ] status: always learning
+[....] next boot → building something cool
 ```
 
 <picture>
@@ -43,7 +43,7 @@
 <tr>
 <td width="65%" valign="top">
 
-I started just recently: account set up, first lines of Python written, and already
+I started for curiosity: account set up, first lines of Python written, and already
 happily losing hours in the terminal. There are no shortcuts—I’m grasping
 each concept from the ground up before moving on to the next. This README is,
 literally, my programmer `git log`: it evolves whenever I have something new to share.
@@ -67,15 +67,15 @@ literally, my programmer `git log`: it evolves whenever I have something new to 
 skills/
 ├── ready/
 │   ├── python          # + libreries, frameworks, etc.
+│   ├── java
 │   ├── git
-│   ├── dsa
+|   ├── sql
+|   ├── dsa
+|   ├── jupyter notebook (google colab)
 │   └── markdown
 └── building/
-    ├── sql
-    ├── javascript      # + libreries, to decide.
-    ├── typescript
-    ├── java
-    └── rust
+    ├── AI              # machine Learning, deep Learning, llm, math, etc.
+    └── projects
 ```
 
 <!-- ✏️ EDITAR: cuando domines algo de "building/", muévelo a "ready/".
